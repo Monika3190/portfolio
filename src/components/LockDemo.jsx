@@ -65,7 +65,7 @@ function Pane({ who, state, onOpen, onClose }) {
           </div>
         </div>
         {s === 'closed' ? (
-          <button type="button" onClick={onOpen} className="rounded-full bg-paper px-4 py-2 text-sm font-semibold text-ink hover:bg-lime">
+          <button type="button" onClick={onOpen} className="rounded-full bg-paper px-4 py-2 text-sm font-semibold text-ink hover:bg-accent">
             Open document
           </button>
         ) : (
@@ -88,7 +88,7 @@ function Pane({ who, state, onOpen, onClose }) {
           )}
           {(s === 'editing' || s === 'readonly') && (
             <motion.div key="e" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} className="flex h-full flex-col gap-3">
-              <div className={`flex items-center gap-2 rounded-lg px-3 py-2 text-xs ${editable ? 'bg-lime/10 text-lime' : 'bg-ember/10 text-ember'}`}>
+              <div className={`flex items-center gap-2 rounded-lg px-3 py-2 text-xs ${editable ? 'bg-accent/10 text-accent' : 'bg-ember/10 text-ember'}`}>
                 {editable ? <Pencil size={13} /> : <Lock size={13} />}
                 {editable ? 'You hold the lock — editing enabled' : `Locked by ${state.lock?.userName ?? 'another user'} — view only`}
               </div>
@@ -97,7 +97,7 @@ function Pane({ who, state, onOpen, onClose }) {
                 id={`doc-${who}`}
                 readOnly={!editable}
                 defaultValue={'All personnel must wear PPE on site.\nEquipment certificates are reviewed monthly.'}
-                className={`min-h-[110px] flex-1 resize-none rounded-lg bg-transparent p-2 font-mono text-xs leading-relaxed outline-none ${editable ? 'ring-1 ring-lime/30' : 'cursor-not-allowed text-paper/50'}`}
+                className={`min-h-[110px] flex-1 resize-none rounded-lg bg-transparent p-2 font-mono text-xs leading-relaxed outline-none ${editable ? 'ring-1 ring-accent/30' : 'cursor-not-allowed text-paper/50'}`}
               />
               {!editable && <p className="flex items-center gap-1.5 text-[11px] text-mute"><Eye size={12} /> Edits are disabled while another user holds the lock</p>}
             </motion.div>
@@ -119,7 +119,7 @@ export default function LockDemo() {
     <div className="rounded-[2rem] border border-line bg-ink p-4 md:p-8">
       <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
         <div>
-          <p className="label text-lime">Interactive simulation</p>
+          <p className="label text-accent">Interactive simulation</p>
           <p className="mt-1 text-paper/70">Open the document as Asha, then try as Bilal.</p>
         </div>
         <button type="button" onClick={() => dispatch({ type: 'reset' })} className="label rounded-full border border-line px-4 py-2 hover:text-paper">
@@ -133,7 +133,7 @@ export default function LockDemo() {
       <div className="mt-4 grid gap-4 md:grid-cols-[1fr_1.3fr]">
         <div className="rounded-2xl border border-line bg-ink-2 p-5 font-mono text-xs">
           <p className="label mb-3 flex items-center gap-2">
-            {state.lock ? <Lock size={12} className="text-lime" /> : <LockOpen size={12} />} store.documentLock
+            {state.lock ? <Lock size={12} className="text-accent" /> : <LockOpen size={12} />} store.documentLock
           </p>
           <pre className="whitespace-pre-wrap text-paper/80">{JSON.stringify(state.lock ?? { status: 'unlocked' }, null, 2)}</pre>
         </div>
@@ -143,7 +143,7 @@ export default function LockDemo() {
           <ul className="space-y-1.5">
             <AnimatePresence initial={false}>
               {state.log.map((l) => (
-                <motion.li key={l.k} initial={{ opacity: 0, x: -10 }} animate={{ opacity: 1, x: 0 }} className={l.tone === 'ok' ? 'text-lime' : l.tone === 'warn' ? 'text-ember' : 'text-paper/60'}>
+                <motion.li key={l.k} initial={{ opacity: 0, x: -10 }} animate={{ opacity: 1, x: 0 }} className={l.tone === 'ok' ? 'text-accent' : l.tone === 'warn' ? 'text-ember' : 'text-paper/60'}>
                   <span className="text-mute">{l.stamp}</span> {l.line}
                 </motion.li>
               ))}

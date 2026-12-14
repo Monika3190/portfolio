@@ -35,16 +35,16 @@ export default function Contact() {
 
   return (
     <section ref={ref} id="contact" aria-labelledby="contact-title" className="relative overflow-hidden pt-28 md:pt-40">
-      <div className="pointer-events-none absolute left-1/2 top-1/3 h-[60vw] w-[60vw] -translate-x-1/2 rounded-full bg-lime/10 blur-[120px]" aria-hidden="true" />
+      <div className="pointer-events-none absolute left-1/2 top-1/3 h-[60vw] w-[60vw] -translate-x-1/2 rounded-full bg-accent/10 blur-[120px]" aria-hidden="true" />
       <div className="container-x relative">
         <div className="mb-6 flex items-center gap-4">
-          <span className="label text-lime">06</span>
+          <span className="label text-accent">06</span>
           <span className="h-px w-12 bg-line" />
           <span className="label">Contact</span>
         </div>
         <h2 id="contact-title" className="display text-[clamp(3rem,11vw,11rem)]">
           <RevealText text="Let’s build" className="block" />
-          <RevealText text="something great." className="serif-i block text-lime" delay={0.15} />
+          <RevealText text="something great." className="serif-i block text-accent" delay={0.15} />
         </h2>
 
         <div className="mt-16 grid gap-10 lg:grid-cols-[1.3fr_1fr] lg:items-end">
@@ -54,8 +54,8 @@ export default function Contact() {
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <Magnetic strength={0.25}>
-                <a href={`mailto:${profile.email}`} className="group inline-flex items-center gap-3 rounded-full bg-lime py-2 pl-2 pr-7 text-[clamp(1rem,2.2vw,1.5rem)] font-semibold text-ink">
-                  <span className="grid h-12 w-12 place-items-center rounded-full bg-ink text-lime"><Mail size={20} /></span>
+                <a href={`mailto:${profile.email}`} className="group inline-flex items-center gap-3 rounded-full bg-accent py-2 pl-2 pr-7 text-[clamp(1rem,2.2vw,1.5rem)] font-semibold text-ink">
+                  <span className="grid h-12 w-12 place-items-center rounded-full bg-ink text-accent"><Mail size={20} /></span>
                   {profile.email}
                 </a>
               </Magnetic>
@@ -63,11 +63,11 @@ export default function Contact() {
                 type="button"
                 onClick={copy}
                 aria-label={copied ? 'Email copied' : 'Copy email address'}
-                className="grid h-16 w-16 place-items-center rounded-full border border-line transition-colors hover:border-lime hover:text-lime"
+                className="grid h-16 w-16 place-items-center rounded-full border border-line transition-colors hover:border-accent hover:text-accent"
               >
                 {copied ? <Check size={20} /> : <Copy size={20} />}
               </button>
-              <span role="status" aria-live="polite" className="label text-lime">{copied ? 'Copied!' : ''}</span>
+              <span role="status" aria-live="polite" className="label text-accent">{copied ? 'Copied!' : ''}</span>
             </div>
           </div>
           <ul className="divide-y divide-line border-y border-line">
@@ -77,7 +77,7 @@ export default function Contact() {
                   href={l.href}
                   {...(l.external ? { target: '_blank', rel: 'noreferrer' } : {})}
                   {...(l.download ? { download: l.download } : {})}
-                  className="group flex items-center justify-between py-5 text-xl transition-colors hover:text-lime"
+                  className="group flex items-center justify-between py-5 text-xl transition-colors hover:text-accent"
                 >
                   <span className="flex items-center gap-4">{l.icon} {l.label}</span>
                   <ArrowUpRight className="transition-transform duration-500 group-hover:rotate-45" />
@@ -95,7 +95,7 @@ export default function Contact() {
       <footer className="container-x flex flex-col gap-4 border-t border-line py-8 text-sm text-mute md:flex-row md:items-center md:justify-between">
         <span>© {new Date().getFullYear()} {profile.name}. Designed & built with React.</span>
         <span className="label">{profile.location} · <Clock tz={profile.timezone} /></span>
-        <button type="button" onClick={() => scrollTo(0)} className="label w-fit hover:text-lime">Back to top ↑</button>
+        <button type="button" onClick={() => scrollTo(0)} className="label w-fit hover:text-accent">Back to top ↑</button>
       </footer>
     </section>
   )

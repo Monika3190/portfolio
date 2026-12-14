@@ -1,15 +1,15 @@
 @import 'tailwindcss';
 
 @theme {
-  --color-ink: #0c0c0c;
-  --color-ink-2: #141414;
-  --color-ink-3: #1c1c1c;
-  --color-line: #2a2a28;
-  --color-paper: #f2efe9;
-  --color-mute: #8f8c85;
-  --color-lime: #d4ff3a;
-  --color-ember: #ff6a2b;
-  --color-violet: #9b8cff;
+  --color-ink: #0b1120;
+  --color-ink-2: #101a2e;
+  --color-ink-3: #16223a;
+  --color-line: #24314b;
+  --color-paper: #e8edf5;
+  --color-mute: #8b97ad;
+  --color-accent: #5b8def;
+  --color-ember: #f0a04b;
+  --color-violet: #a78bfa;
 
   --font-sans: 'Inter Tight Variable', ui-sans-serif, system-ui, sans-serif;
   --font-serif: 'Instrument Serif', ui-serif, Georgia, serif;
@@ -40,11 +40,11 @@
     overflow-x: hidden;
   }
   ::selection {
-    background: var(--color-lime);
+    background: var(--color-accent);
     color: var(--color-ink);
   }
   :focus-visible {
-    outline: 2px solid var(--color-lime);
+    outline: 2px solid var(--color-accent);
     outline-offset: 3px;
     border-radius: 4px;
   }
@@ -96,9 +96,9 @@
     white-space: nowrap;
   }
   .placeholder {
-    outline: 1px dashed color-mix(in oklab, var(--color-lime) 70%, transparent);
+    outline: 1px dashed color-mix(in oklab, var(--color-accent) 70%, transparent);
     outline-offset: 3px;
-    color: color-mix(in oklab, var(--color-lime) 85%, white);
+    color: color-mix(in oklab, var(--color-accent) 85%, white);
     border-radius: 4px;
   }
   .grain {

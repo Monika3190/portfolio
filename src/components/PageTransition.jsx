@@ -10,7 +10,7 @@ export default function PageTransition({ children }) {
     <>
       <motion.div
         aria-hidden="true"
-        className="pointer-events-none fixed inset-0 z-[80] origin-bottom bg-lime"
+        className="pointer-events-none fixed inset-0 z-[80] origin-bottom bg-accent"
         initial={{ scaleY: 1 }}
         animate={{ scaleY: 0, transition: { duration: 0.8, ease, delay: 0.1 } }}
         exit={{ scaleY: 0 }}

@@ -4,7 +4,7 @@ import SectionHeading from '../components/SectionHeading'
 import { principles } from '../data/profile'
 import { useReducedMotionPref } from '../hooks/useMediaQuery'
 
-const tones = ['bg-ink-2', 'bg-ink-3', 'bg-[#202020]', 'bg-lime text-ink']
+const tones = ['bg-ink-2', 'bg-ink-3', 'bg-[#1b2842]', 'bg-accent text-ink']
 
 /** Sticky cards that stack and recede as you scroll. */
 function Card({ item, i, total, progress }) {
@@ -19,7 +19,7 @@ function Card({ item, i, total, progress }) {
         className={`relative flex h-[min(560px,64svh)] w-full flex-col justify-between overflow-hidden rounded-[2rem] border border-line p-7 md:p-12 ${tones[i % tones.length]}`}
       >
         <div className="flex items-start justify-between gap-6">
-          <span className={`shrink-0 whitespace-nowrap font-mono text-sm ${isLast ? 'text-ink/60' : 'text-lime'}`}>{item.no} / 0{total}</span>
+          <span className={`shrink-0 whitespace-nowrap font-mono text-sm ${isLast ? 'text-ink/60' : 'text-accent'}`}>{item.no} / 0{total}</span>
           <ul className="hidden flex-wrap justify-end gap-2 sm:flex">
             {item.tags.map((t) => (
               <li key={t} className={`chip ${isLast ? 'border-ink/25 text-ink' : ''}`}>{t}</li>

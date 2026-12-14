@@ -5,7 +5,7 @@ export default function SectionHeading({ index, label, title, italic, className 
   return (
     <header className={`mb-14 md:mb-20 ${className}`}>
       <div className="mb-6 flex items-center gap-4">
-        <span className="label text-lime">{index}</span>
+        <span className="label text-accent">{index}</span>
         <span className="h-px w-12 bg-line" />
         <Scramble className="label" text={label} />
       </div>
@@ -14,7 +14,7 @@ export default function SectionHeading({ index, label, title, italic, className 
         {italic && (
           <>
             {' '}
-            <RevealText text={italic} className="serif-i text-lime" delay={0.15} />
+            <RevealText text={italic} className="serif-i text-accent" delay={0.15} />
           </>
         )}
       </h2>

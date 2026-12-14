@@ -63,7 +63,7 @@ export default function App() {
   return (
     <MotionConfig reducedMotion="user">
       <SmoothScrollProvider>
-        <a href="#main" className="sr-only z-[90] rounded-full bg-lime px-4 py-2 font-semibold text-ink focus:not-sr-only focus:fixed focus:left-4 focus:top-4">
+        <a href="#main" className="sr-only z-[90] rounded-full bg-accent px-4 py-2 font-semibold text-ink focus:not-sr-only focus:fixed focus:left-4 focus:top-4">
           Skip to content
         </a>
         <AnimatePresence>{loading && <Preloader key="intro" onDone={done} />}</AnimatePresence>

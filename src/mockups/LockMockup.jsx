@@ -6,11 +6,11 @@ export default function LockMockup({ compact = false }) {
   const lines = [92, 78, 85, 60, 88, 70]
   return (
     <div className="relative aspect-[4/3] w-full select-none" aria-hidden="true">
-      <div className="absolute inset-0 rounded-[2rem] bg-[radial-gradient(circle_at_50%_40%,rgba(155,140,255,0.2),transparent_60%)]" />
-      <Window title="docs / policy-v4 — Editing" className="absolute left-[3%] top-[8%] w-[58%]" accent="#9b8cff">
+      <div className="absolute inset-0 rounded-[2rem] bg-[radial-gradient(circle_at_50%_40%,rgba(167,139,250,0.2),transparent_60%)]" />
+      <Window title="docs / policy-v4 — Editing" className="absolute left-[3%] top-[8%] w-[58%]" accent="#a78bfa">
         <div className="space-y-2 p-4 text-[10px]">
           <div className="mb-3 flex items-center justify-between">
-            <span className="flex items-center gap-1.5 rounded-full bg-lime/15 px-2 py-1 text-lime"><Pencil size={11} /> You have the lock</span>
+            <span className="flex items-center gap-1.5 rounded-full bg-accent/15 px-2 py-1 text-accent"><Pencil size={11} /> You have the lock</span>
             <span className="grid h-6 w-6 place-items-center rounded-full bg-violet font-semibold text-ink">A</span>
           </div>
           {lines.map((w, i) => (
@@ -19,7 +19,7 @@ export default function LockMockup({ compact = false }) {
           <div className="h-2 w-1/3 rounded-full bg-violet/70" />
         </div>
       </Window>
-      <Window title="docs / policy-v4 — Read only" className="absolute bottom-[6%] right-[3%] w-[58%]" accent="#ff6a2b">
+      <Window title="docs / policy-v4 — Read only" className="absolute bottom-[6%] right-[3%] w-[58%]" accent="#f0a04b">
         <div className="space-y-2 p-4 text-[10px]">
           <div className="mb-3 flex items-center gap-2 rounded-lg border border-ember/30 bg-ember/10 px-2.5 py-2 text-ember">
             <Lock size={12} /> Locked by User A — view only

@@ -55,17 +55,17 @@ export default function Preloader({ onDone }) {
               initial={{ y: '100%' }}
               animate={{ y: 0 }}
               transition={{ duration: 0.45, ease }}
-              className={`display text-[clamp(2rem,6vw,5rem)] ${word === 'Monika Uke' ? 'text-lime' : 'text-paper'}`}
+              className={`display text-[clamp(2rem,6vw,5rem)] ${word === 'Monika Uke' ? 'text-accent' : 'text-paper'}`}
             >
               {word}
             </motion.p>
           </div>
-          <p className="display tabular-nums text-[clamp(4rem,16vw,14rem)] leading-none text-lime">
+          <p className="display tabular-nums text-[clamp(4rem,16vw,14rem)] leading-none text-accent">
             {count}
             <span className="text-[0.3em] text-mute">%</span>
           </p>
         </div>
-        <div className="absolute inset-x-0 bottom-0 h-[3px] origin-left bg-lime" style={{ transform: `scaleX(${count / 100})` }} />
+        <div className="absolute inset-x-0 bottom-0 h-[3px] origin-left bg-accent" style={{ transform: `scaleX(${count / 100})` }} />
       </motion.div>
     </motion.div>
   )

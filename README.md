@@ -9,7 +9,7 @@ A premium, motion-led developer portfolio built with **React + Vite + Tailwind C
 | | |
 |---|---|
 | **Mood** | A dark, editorial magazine that happens to be interactive. Quiet surfaces, loud typography, one electric accent. |
-| **Palette** | Near-black `#0c0c0c` · off-white `#f2efe9` · electric lime `#d4ff3a` (primary accent). Orange `#ff6a2b` and violet `#9b8cff` appear only as per-project accents. |
+| **Palette** | Deep navy `#0b1120` · soft white `#e8edf5` · azure blue `#5b8def` (primary accent). Amber `#f0a04b` and violet `#a78bfa` appear only as per-project accents. |
 | **Type** | *Inter Tight* (heavy, tight-tracked uppercase display), *Instrument Serif* italic for emotional accents ("React.", "shipped."), *JetBrains Mono* for labels/metadata — the "code" voice. |
 | **Signature visual** | An orbital "component tree" in the hero — three tilted orbits around a lime core, tilting with the cursor, surrounded by floating tech labels at different parallax depths. |
 | **Texture** | Subtle film grain + faint engineering grid. No heavy gradients, no generic glass cards. |

@@ -11,8 +11,8 @@ export default function InventoryMockup({ compact = false }) {
   ]
   return (
     <div className="relative aspect-[4/3] w-full select-none" aria-hidden="true">
-      <div className="absolute inset-0 rounded-[2rem] bg-[radial-gradient(circle_at_70%_30%,rgba(255,106,43,0.2),transparent_60%)]" />
-      <Window title="inventory / catalogue" className="absolute right-[4%] top-[6%] w-[80%]" accent="#ff6a2b">
+      <div className="absolute inset-0 rounded-[2rem] bg-[radial-gradient(circle_at_70%_30%,rgba(240,160,75,0.2),transparent_60%)]" />
+      <Window title="inventory / catalogue" className="absolute right-[4%] top-[6%] w-[80%]" accent="#f0a04b">
         <div className="space-y-3 p-4 text-[10px] text-white/70">
           <div className="flex items-center gap-2">
             <div className="flex flex-1 items-center gap-2 rounded-lg bg-white/5 px-3 py-2 text-white/40"><Search size={12} /> Search items</div>
@@ -28,7 +28,7 @@ export default function InventoryMockup({ compact = false }) {
             {rows.map(([n, s, k], i) => (
               <div key={n} className="grid grid-cols-[1fr_70px_60px] items-center border-t border-white/5 px-3 py-2.5">
                 <span className="flex items-center gap-2 text-white/80"><Package size={12} className="text-white/40" /> {n}</span>
-                <span className={k === 'ok' ? 'text-lime' : k === 'low' ? 'text-ember' : 'text-violet'}>{s}</span>
+                <span className={k === 'ok' ? 'text-accent' : k === 'low' ? 'text-ember' : 'text-violet'}>{s}</span>
                 <span className="flex justify-end gap-1">
                   <span className="grid h-5 w-5 place-items-center rounded bg-white/5">−</span>
                   <span className="grid h-5 w-5 place-items-center rounded bg-white/10 text-white">{i + 1}</span>
@@ -38,7 +38,7 @@ export default function InventoryMockup({ compact = false }) {
           </div>
         </div>
       </Window>
-      <div data-depth="1.6" className="absolute bottom-[8%] left-[2%] w-[44%] rounded-2xl border border-white/10 bg-[#1e1e1e]/95 p-4 text-[10px] shadow-2xl backdrop-blur">
+      <div data-depth="1.6" className="absolute bottom-[8%] left-[2%] w-[44%] rounded-2xl border border-white/10 bg-[#17233b]/95 p-4 text-[10px] shadow-2xl backdrop-blur">
         <div className="mb-3 flex items-center gap-2 text-[11px] font-semibold text-white"><ShoppingCart size={14} className="text-ember" /> Order draft</div>
         {['Steel brackets × 1', 'Cable trays × 2', 'Anchor bolts × 3'].map((t) => (
           <div key={t} className="border-t border-white/5 py-1.5 text-white/70">{t}</div>

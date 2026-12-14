@@ -33,7 +33,7 @@ export default function Marquee({ items, baseVelocity = -2, className = '' }) {
       {items.map((it, i) => (
         <span key={i} className="flex items-center gap-8 pr-8">
           <span className={i % 2 ? 'serif-i normal-case' : ''}>{it}</span>
-          <span className="text-lime" aria-hidden="true">✦</span>
+          <span className="text-accent" aria-hidden="true">✦</span>
         </span>
       ))}
     </>

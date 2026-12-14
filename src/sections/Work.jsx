@@ -118,7 +118,7 @@ function HorizontalShowcase() {
         <div className="flex h-full w-[38vw] shrink-0 flex-col justify-center pl-[clamp(1.25rem,4vw,3.5rem)] pr-16">
           <p className="label mb-6">Scroll →</p>
           <p className="display text-[clamp(3rem,6vw,6rem)]">
-            Three <span className="serif-i text-lime">problems,</span>
+            Three <span className="serif-i text-accent">problems,</span>
             <br />
             three builds.
           </p>
@@ -151,17 +151,17 @@ function HorizontalShowcase() {
         ))}
         <div className="flex h-full w-[50vw] shrink-0 flex-col justify-center border-l border-line px-16">
           <p className="display text-[clamp(2.5rem,5vw,5rem)]">
-            Want the <span className="serif-i text-lime">details?</span>
+            Want the <span className="serif-i text-accent">details?</span>
           </p>
           <p className="mt-6 max-w-sm text-paper/70">Each case study breaks down the problem, my contribution and how it was built.</p>
-          <Link to={`/work/${projects[0].slug}`} className="mt-8 inline-flex w-fit items-center gap-2 rounded-full bg-lime px-6 py-4 font-semibold text-ink">
+          <Link to={`/work/${projects[0].slug}`} className="mt-8 inline-flex w-fit items-center gap-2 rounded-full bg-accent px-6 py-4 font-semibold text-ink">
             Start with case 01 <ArrowUpRight size={18} />
           </Link>
         </div>
       </div>
       <div className="container-x absolute inset-x-0 bottom-8">
         <div className="h-px w-full bg-line">
-          <div data-work-progress className="h-px origin-left scale-x-0 bg-lime" />
+          <div data-work-progress className="h-px origin-left scale-x-0 bg-accent" />
         </div>
       </div>
     </div>

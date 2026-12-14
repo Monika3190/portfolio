@@ -3,7 +3,7 @@ import { motion, useMotionTemplate, useMotionValue, useSpring, useTransform } fr
 import { useFinePointer, useReducedMotionPref } from '../hooks/useMediaQuery'
 
 /** 3D tilt toward the cursor with a soft spotlight sheen. */
-export default function Tilt({ children, max = 8, className = '', glow = 'rgba(212,255,58,0.16)' }) {
+export default function Tilt({ children, max = 8, className = '', glow = 'rgba(91,141,239,0.16)' }) {
   const ref = useRef(null)
   const fine = useFinePointer()
   const reduced = useReducedMotionPref()

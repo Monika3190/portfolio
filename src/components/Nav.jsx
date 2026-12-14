@@ -72,7 +72,7 @@ export default function Nav() {
       >
         <nav aria-label="Primary" className="container-x flex h-20 items-center justify-between">
           <Link to="/" onClick={(e) => { if (pathname === '/') { e.preventDefault(); go('top') } }} className="group flex items-center gap-3" aria-label="Monika Uke — home">
-            <span className="grid h-10 w-10 place-items-center rounded-full bg-paper font-extrabold tracking-tighter text-ink transition-colors group-hover:bg-lime">
+            <span className="grid h-10 w-10 place-items-center rounded-full bg-paper font-extrabold tracking-tighter text-ink transition-colors group-hover:bg-accent">
               MU
             </span>
             <span className="hidden text-sm font-semibold leading-tight sm:block">
@@ -87,7 +87,7 @@ export default function Nav() {
                 <a href={`/#${l.id}`} onClick={handle(l.id)} className="group relative px-3 py-2 text-sm text-paper/80 transition-colors hover:text-paper">
                   <span className="relative inline-block overflow-hidden">
                     <span className="block transition-transform duration-500 ease-out-expo group-hover:-translate-y-full">{l.label}</span>
-                    <span className="absolute left-0 top-full block text-lime transition-transform duration-500 ease-out-expo group-hover:-translate-y-full">{l.label}</span>
+                    <span className="absolute left-0 top-full block text-accent transition-transform duration-500 ease-out-expo group-hover:-translate-y-full">{l.label}</span>
                   </span>
                 </a>
               </li>
@@ -99,7 +99,7 @@ export default function Nav() {
               {profile.location} · <Clock tz={profile.timezone} />
             </span>
             <Magnetic>
-              <a href="/#contact" onClick={handle('contact')} className="hidden rounded-full bg-lime px-5 py-2.5 text-sm font-semibold text-ink sm:inline-flex">
+              <a href="/#contact" onClick={handle('contact')} className="hidden rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-ink sm:inline-flex">
                 Let’s talk
               </a>
             </Magnetic>
@@ -141,7 +141,7 @@ export default function Nav() {
                     animate={{ y: 0 }}
                     exit={{ y: '100%' }}
                     transition={{ duration: 0.7, ease, delay: 0.15 + i * 0.05 }}
-                    className="display group flex items-baseline gap-4 text-[clamp(2.6rem,11vw,5rem)] hover:text-lime"
+                    className="display group flex items-baseline gap-4 text-[clamp(2.6rem,11vw,5rem)] hover:text-accent"
                   >
                     <span className="font-mono text-sm font-normal text-mute">0{i + 1}</span>
                     {l.label}

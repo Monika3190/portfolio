@@ -32,7 +32,7 @@ function Word({ children, progress, range, reduced }) {
   const opacity = useTransform(progress, range, [0.14, 1])
   const highlight = /React|GlobalLogic|simple\./.test(children)
   return (
-    <motion.span style={{ opacity: reduced ? 1 : opacity }} className={`mr-[0.25em] inline-block ${highlight ? 'serif-i text-lime' : ''}`}>
+    <motion.span style={{ opacity: reduced ? 1 : opacity }} className={`mr-[0.25em] inline-block ${highlight ? 'serif-i text-accent' : ''}`}>
       {children}
     </motion.span>
   )
@@ -55,12 +55,12 @@ function LayeredVisual() {
         <div className="flex h-full flex-col justify-between p-7">
           <span className="label">Monika Uke</span>
           <span className="display text-[clamp(6rem,14vw,10rem)] leading-none text-paper">
-            M<span className="serif-i text-lime">u</span>
+            M<span className="serif-i text-accent">u</span>
           </span>
           <span className="label">Frontend · Since 2016</span>
         </div>
       </motion.div>
-      <motion.div style={{ y: y2, rotate: rot }} className="absolute -right-4 bottom-[8%] w-[70%] rounded-2xl bg-lime p-5 font-mono text-[11px] leading-relaxed text-ink shadow-2xl sm:-right-8">
+      <motion.div style={{ y: y2, rotate: rot }} className="absolute -right-4 bottom-[8%] w-[70%] rounded-2xl bg-accent p-5 font-mono text-[11px] leading-relaxed text-ink shadow-2xl sm:-right-8">
         <div className="opacity-60">// how I think about UI</div>
         <div><b>const</b> ui = compose(</div>
         <div className="pl-4">reusable(components),</div>
@@ -102,7 +102,7 @@ export default function About() {
                   <dt className="order-2 text-sm leading-snug text-mute">{s.label}</dt>
                   <dd className="order-1 display text-5xl">
                     {s.value}
-                    <span className="ml-1 font-mono text-xs font-normal tracking-normal text-lime">{s.suffix}</span>
+                    <span className="ml-1 font-mono text-xs font-normal tracking-normal text-accent">{s.suffix}</span>
                   </dd>
                 </motion.div>
               ))}
@@ -110,18 +110,18 @@ export default function About() {
 
             <div className="mt-16 grid gap-10 md:grid-cols-2">
               <Reveal>
-                <h3 className="label mb-4 text-lime">Philosophy</h3>
+                <h3 className="label mb-4 text-accent">Philosophy</h3>
                 <p className="text-lg leading-relaxed text-paper/80">
                   Good frontend work is invisible: the user just gets their job done. I aim for components that are easy to reuse,
                   state that is easy to reason about, and interfaces that stay fast and accessible as products grow.
                 </p>
               </Reveal>
               <Reveal delay={0.1}>
-                <h3 className="label mb-4 text-lime">What I bring</h3>
+                <h3 className="label mb-4 text-accent">What I bring</h3>
                 <ul className="space-y-2.5">
                   {strengths.map((s) => (
                     <li key={s} className="flex gap-3 text-paper/80">
-                      <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-lime" />
+                      <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
                       {s}
                     </li>
                   ))}

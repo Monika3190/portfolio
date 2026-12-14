@@ -31,14 +31,14 @@ export default function Expertise() {
                     <span className="label w-8">0{gi + 1}</span>
                     <span
                       className={`display text-[clamp(2.4rem,8vw,7rem)] transition-all duration-700 ease-out-expo ${
-                        isOpen ? 'translate-x-2 text-lime' : 'text-outline group-hover:text-paper'
+                        isOpen ? 'translate-x-2 text-accent' : 'text-outline group-hover:text-paper'
                       }`}
                     >
                       {g.title}
                     </span>
                     <span className="flex items-center gap-4">
                       <span className="label hidden md:inline">{g.skills.length} skills</span>
-                      <span className={`grid h-12 w-12 place-items-center rounded-full border border-line transition-transform duration-500 ${isOpen ? 'rotate-45 bg-lime text-ink' : ''}`}>
+                      <span className={`grid h-12 w-12 place-items-center rounded-full border border-line transition-transform duration-500 ${isOpen ? 'rotate-45 bg-accent text-ink' : ''}`}>
                         <Plus size={18} />
                       </span>
                     </span>
@@ -67,7 +67,7 @@ export default function Expertise() {
                               key={s}
                               variants={{ hidden: { opacity: 0, y: 16, scale: 0.9 }, show: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.5, ease } } }}
                               whileHover={{ y: -4 }}
-                              className="chip cursor-default bg-ink-2 px-4 py-2 text-sm hover:border-lime hover:text-lime"
+                              className="chip cursor-default bg-ink-2 px-4 py-2 text-sm hover:border-accent hover:text-accent"
                             >
                               {s}
                             </motion.li>
@@ -83,10 +83,10 @@ export default function Expertise() {
         </div>
       </div>
 
-      <div className="mt-28 -rotate-2 border-y border-line bg-lime py-5 text-ink">
+      <div className="mt-28 -rotate-2 border-y border-line bg-accent py-5 text-ink">
         <Marquee
           items={['React.js', 'Redux Toolkit', 'TypeScript', 'Micro Frontends', 'Tailwind CSS', 'REST APIs', 'Jest', 'React Testing Library']}
-          className="display text-[clamp(2rem,5vw,4rem)] [&_.text-lime]:text-ink"
+          className="display text-[clamp(2rem,5vw,4rem)] [&_.text-accent]:text-ink"
           baseVelocity={-3}
         />
       </div>

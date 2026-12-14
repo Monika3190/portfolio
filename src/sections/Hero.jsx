@@ -28,28 +28,28 @@ function Orbit({ mx, my }) {
       <svg viewBox="0 0 400 400" className="h-full w-full overflow-visible" aria-hidden="true">
         <defs>
           <radialGradient id="core" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stopColor="#d4ff3a" stopOpacity="0.9" />
-            <stop offset="55%" stopColor="#d4ff3a" stopOpacity="0.15" />
-            <stop offset="100%" stopColor="#d4ff3a" stopOpacity="0" />
+            <stop offset="0%" stopColor="#5b8def" stopOpacity="0.9" />
+            <stop offset="55%" stopColor="#5b8def" stopOpacity="0.15" />
+            <stop offset="100%" stopColor="#5b8def" stopOpacity="0" />
           </radialGradient>
         </defs>
         <circle cx="200" cy="200" r="120" fill="url(#core)" />
         <g className="anim-spin-slow" style={{ transformOrigin: '200px 200px' }}>
-          <ellipse cx="200" cy="200" rx="190" ry="72" fill="none" stroke="#f2efe9" strokeOpacity="0.22" />
-          <circle cx="390" cy="200" r="7" fill="#d4ff3a" />
-          <circle cx="10" cy="200" r="4" fill="#f2efe9" />
+          <ellipse cx="200" cy="200" rx="190" ry="72" fill="none" stroke="#e8edf5" strokeOpacity="0.22" />
+          <circle cx="390" cy="200" r="7" fill="#5b8def" />
+          <circle cx="10" cy="200" r="4" fill="#e8edf5" />
         </g>
         <g className="anim-spin-rev" style={{ transformOrigin: '200px 200px' }}>
-          <ellipse cx="200" cy="200" rx="190" ry="72" fill="none" stroke="#f2efe9" strokeOpacity="0.22" transform="rotate(60 200 200)" />
-          <circle cx="295" cy="364" r="5" fill="#ff6a2b" />
+          <ellipse cx="200" cy="200" rx="190" ry="72" fill="none" stroke="#e8edf5" strokeOpacity="0.22" transform="rotate(60 200 200)" />
+          <circle cx="295" cy="364" r="5" fill="#f0a04b" />
         </g>
         <g className="anim-spin-slow" style={{ transformOrigin: '200px 200px', animationDuration: '28s' }}>
-          <ellipse cx="200" cy="200" rx="190" ry="72" fill="none" stroke="#f2efe9" strokeOpacity="0.22" transform="rotate(120 200 200)" />
-          <circle cx="105" cy="364" r="6" fill="#9b8cff" />
+          <ellipse cx="200" cy="200" rx="190" ry="72" fill="none" stroke="#e8edf5" strokeOpacity="0.22" transform="rotate(120 200 200)" />
+          <circle cx="105" cy="364" r="6" fill="#a78bfa" />
         </g>
-        <circle cx="200" cy="200" r="150" fill="none" stroke="#f2efe9" strokeOpacity="0.08" strokeDasharray="2 8" />
-        <circle cx="200" cy="200" r="22" fill="#0c0c0c" stroke="#d4ff3a" strokeWidth="1.5" />
-        <circle cx="200" cy="200" r="7" fill="#d4ff3a" />
+        <circle cx="200" cy="200" r="150" fill="none" stroke="#e8edf5" strokeOpacity="0.08" strokeDasharray="2 8" />
+        <circle cx="200" cy="200" r="22" fill="#0b1120" stroke="#5b8def" strokeWidth="1.5" />
+        <circle cx="200" cy="200" r="7" fill="#5b8def" />
       </svg>
     </motion.div>
   )
@@ -67,7 +67,7 @@ function FloatingLabel({ t, x, y, d, mx, my, i }) {
       className="absolute"
     >
       <span className="chip anim-float bg-ink/70 backdrop-blur-sm" style={{ animationDelay: `${i * -0.9}s` }}>
-        <span className="h-1.5 w-1.5 rounded-full bg-lime" /> {t}
+        <span className="h-1.5 w-1.5 rounded-full bg-accent" /> {t}
       </span>
     </motion.span>
   )
@@ -114,10 +114,10 @@ export default function Hero() {
           transition={{ duration: 0.8, ease, delay: 0.2 }}
           className="flex flex-wrap items-center justify-between gap-4"
         >
-          <span className="chip border-lime/40 text-lime">
+          <span className="chip border-accent/40 text-accent">
             <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full rounded-full bg-lime anim-pulse-ring" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-lime" />
+              <span className="absolute inline-flex h-full w-full rounded-full bg-accent anim-pulse-ring" />
+              <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
             </span>
             {profile.yearsIT} years in IT · {profile.yearsReact} with React
           </span>
@@ -131,12 +131,12 @@ export default function Hero() {
                 <RevealText text="Hello," inView={false} delay={0.3} className="block" />
                 <span className="block">
                   <RevealText text="I’m" inView={false} delay={0.45} />{' '}
-                  <RevealText text="Monika" inView={false} delay={0.55} className="text-lime" />
+                  <RevealText text="Monika" inView={false} delay={0.55} className="text-accent" />
                 </span>
               </motion.span>
               <motion.span style={{ x: title2X }} className="mt-6 block max-w-[22ch] text-[clamp(1.4rem,3.2vw,2.75rem)] leading-[1.02] tracking-[-0.03em]">
                 <RevealText text="Crafting digital experiences with" inView={false} delay={0.8} stagger={0.04} />{' '}
-                <RevealText text="React." inView={false} delay={1.05} className="serif-i text-lime text-[1.2em]" />
+                <RevealText text="React." inView={false} delay={1.05} className="serif-i text-accent text-[1.2em]" />
               </motion.span>
             </h1>
             <motion.p
@@ -158,10 +158,10 @@ export default function Hero() {
                 <a
                   href="#work"
                   onClick={(e) => { e.preventDefault(); scrollTo('#work') }}
-                  className="group inline-flex items-center gap-3 rounded-full bg-lime py-2 pl-6 pr-2 font-semibold text-ink"
+                  className="group inline-flex items-center gap-3 rounded-full bg-accent py-2 pl-6 pr-2 font-semibold text-ink"
                 >
                   View My Work
-                  <span className="grid h-10 w-10 place-items-center rounded-full bg-ink text-lime transition-transform duration-500 group-hover:rotate-[-45deg]">
+                  <span className="grid h-10 w-10 place-items-center rounded-full bg-ink text-accent transition-transform duration-500 group-hover:rotate-[-45deg]">
                     <ArrowDownRight size={18} />
                   </span>
                 </a>
@@ -207,7 +207,7 @@ export default function Hero() {
             aria-label="Scroll to About section"
           >
             <span className="relative flex h-12 w-7 justify-center rounded-full border border-paper/30 pt-2">
-              <span className="anim-scroll-dot h-2 w-1 rounded-full bg-lime" />
+              <span className="anim-scroll-dot h-2 w-1 rounded-full bg-accent" />
             </span>
             <span className="label group-hover:text-paper">Scroll to explore</span>
           </button>

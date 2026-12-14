@@ -15,7 +15,7 @@ export const projects = [
     role: 'Frontend Developer (Associate Consultant)',
     team: '10-member frontend team, feature-based modules',
     mockup: 'safety',
-    accent: '#d4ff3a',
+    accent: '#5b8def',
     summary:
       'Frontend for an employee and site safety platform covering construction equipment and vendor management — built so busy site teams can get through compliance workflows quickly.',
     contribution: [
@@ -61,7 +61,7 @@ export const projects = [
     role: 'Frontend Developer',
     team: '',
     mockup: 'inventory',
-    accent: '#ff6a2b',
+    accent: '#f0a04b',
     summary:
       'A proof of concept for managing inventory and ordering workflows — browsing stock, building orders and tracking them — built from a library of reusable components backed by REST APIs.',
     contribution: [
@@ -102,7 +102,7 @@ export const projects = [
     role: 'Frontend Developer',
     team: '',
     mockup: 'lock',
-    accent: '#9b8cff',
+    accent: '#a78bfa',
     summary:
       'A document-locking workflow built with Redux and API integration: the first person to open a document holds the lock, and everyone else sees it read-only until it is free — no conflicting edits.',
     contribution: [

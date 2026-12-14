@@ -16,7 +16,7 @@ export default function Experience() {
 
         <ol ref={ref} className="relative ml-2 md:ml-0">
           <div aria-hidden="true" className="absolute left-0 top-2 bottom-2 w-px bg-line md:left-[calc(25%-0.5px)]">
-            <motion.div style={{ scaleY: line }} className="h-full w-px origin-top bg-lime" />
+            <motion.div style={{ scaleY: line }} className="h-full w-px origin-top bg-accent" />
           </div>
           {experience.map((e, i) => (
             <motion.li
@@ -27,9 +27,9 @@ export default function Experience() {
               transition={{ duration: 0.9, ease }}
               className="group relative grid gap-4 pb-16 pl-8 md:grid-cols-[25%_1fr] md:gap-0 md:pl-0"
             >
-              <span aria-hidden="true" className="absolute left-[-5px] top-2 h-[11px] w-[11px] rounded-full border-2 border-lime bg-ink transition-colors group-hover:bg-lime md:left-[calc(25%-5.5px)]" />
+              <span aria-hidden="true" className="absolute left-[-5px] top-2 h-[11px] w-[11px] rounded-full border-2 border-accent bg-ink transition-colors group-hover:bg-accent md:left-[calc(25%-5.5px)]" />
               <div className="md:pr-12 md:text-right">
-                <p className="font-mono text-sm text-lime">{e.period}</p>
+                <p className="font-mono text-sm text-accent">{e.period}</p>
                 <p className="label mt-2">{e.place}</p>
               </div>
               <div className="md:pl-12">
@@ -40,7 +40,7 @@ export default function Experience() {
                 <ul className="mt-6 space-y-2.5">
                   {e.points.map((pt) => (
                     <li key={pt} className="flex gap-3 text-paper/80">
-                      <span aria-hidden="true" className="mt-[0.65em] h-px w-4 shrink-0 bg-lime" />
+                      <span aria-hidden="true" className="mt-[0.65em] h-px w-4 shrink-0 bg-accent" />
                       {pt}
                     </li>
                   ))}

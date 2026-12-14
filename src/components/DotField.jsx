@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react'
 import { useFinePointer, useReducedMotionPref } from '../hooks/useMediaQuery'
 
 /**
- * Canvas dot grid that swells, glows lime and pushes away from the cursor.
+ * Canvas dot grid that swells, glows accent and pushes away from the cursor.
  * Runs only while visible; draws a static grid on touch devices / reduced motion.
  */
 export default function DotField({ gap = 30, radius = 170, className = '' }) {
@@ -54,7 +54,7 @@ export default function DotField({ gap = 30, radius = 170, className = '' }) {
           const size = 0.9 + wave * 0.35 + f * 2.6
           ctx.beginPath()
           ctx.arc(x, y, size, 0, Math.PI * 2)
-          ctx.fillStyle = f > 0.02 ? `rgba(212,255,58,${0.25 + f * 0.75})` : `rgba(242,239,233,${0.08 + wave * 0.07})`
+          ctx.fillStyle = f > 0.02 ? `rgba(91,141,239,${0.25 + f * 0.75})` : `rgba(232,237,245,${0.08 + wave * 0.07})`
           ctx.fill()
         }
       }

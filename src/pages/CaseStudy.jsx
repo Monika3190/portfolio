@@ -16,7 +16,7 @@ function Block({ label, title, children }) {
   return (
     <section className="grid gap-6 border-t border-line py-14 md:grid-cols-[1fr_2fr] md:gap-16 md:py-20">
       <div>
-        <p className="label text-lime">{label}</p>
+        <p className="label text-accent">{label}</p>
         {title && <h2 className="mt-3 text-3xl font-bold tracking-[-0.03em]">{title}</h2>}
       </div>
       <div>{children}</div>
@@ -48,7 +48,7 @@ export default function CaseStudy() {
   return (
     <article className="pt-28" aria-labelledby="cs-title">
       <div ref={hero} className="container-x">
-        <Link to="/" state={{ scrollTo: 'work' }} className="label inline-flex items-center gap-2 hover:text-lime">
+        <Link to="/" state={{ scrollTo: 'work' }} className="label inline-flex items-center gap-2 hover:text-accent">
           <ArrowLeft size={14} /> All work
         </Link>
         <div className="mt-10 flex items-center gap-4">
@@ -167,7 +167,7 @@ export default function CaseStudy() {
       >
         <div className="container-x">
           <p className="label">Next case study</p>
-          <p className="display mt-6 flex items-center justify-between gap-6 text-[clamp(2.4rem,8vw,8rem)] transition-colors duration-500 group-hover:text-lime">
+          <p className="display mt-6 flex items-center justify-between gap-6 text-[clamp(2.4rem,8vw,8rem)] transition-colors duration-500 group-hover:text-accent">
             {next.shortTitle}
             <ArrowUpRight className="h-[0.8em] w-[0.8em] shrink-0 transition-transform duration-700 group-hover:rotate-45" />
           </p>
