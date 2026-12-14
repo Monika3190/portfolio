@@ -72,14 +72,17 @@ export default function CaseStudy() {
           variants={staggerParent(0.08, 0.8)}
           initial="hidden"
           animate="show"
-          className="mt-12 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-line bg-line md:grid-cols-4"
+          className="mt-12 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-line bg-line md:auto-cols-fr md:grid-flow-col md:grid-cols-none"
         >
           {[
             ['Role', p.role],
             ['Company', p.company],
+            ['Type', p.type],
             ['Timeline', p.year],
             ['Team', p.team],
-          ].map(([k, v]) => (
+          ]
+            .filter(([, v]) => v)
+            .map(([k, v]) => (
             <motion.div key={k} variants={fadeUp} className="bg-ink p-5">
               <dt className="label mb-2">{k}</dt>
               <dd className="text-sm"><Ph>{v}</Ph></dd>
@@ -148,11 +151,13 @@ export default function CaseStudy() {
           </ul>
         </Block>
 
+        {p.outcome && (
         <Block label="Outcome">
           <p className="text-xl leading-relaxed text-paper/85">
             <Ph>{p.outcome}</Ph>
           </p>
         </Block>
+        )}
       </div>
 
       <Link

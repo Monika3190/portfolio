@@ -58,8 +58,7 @@ src/
 
 Open `src/data/projects.js` and `src/data/profile.js`. Any text that starts with `[` is a placeholder and is shown on the site with a **dashed lime outline** so you can't miss it:
 
-- Project 2 & 3: company/client name, year, team size, outcome.
-- Project 3: how the lock is released (on close / timeout / manual).
+- Projects 2 & 3 intentionally show no company name (Project 2 is marked as a proof of concept). Add `year`, `team` or `outcome` in `projects.js` if you want them shown — empty fields are hidden.
 - `profile.github` — add your GitHub URL (the GitHub link stays hidden while it's empty).
 - Review all case-study text so every sentence is something you can explain in an interview.
 - `index.html` — replace `YOUR-DOMAIN` in the canonical/OG URLs after deploying.

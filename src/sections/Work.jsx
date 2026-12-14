@@ -30,10 +30,12 @@ function ProjectMeta({ p }) {
           <dt className="label mb-1">Role</dt>
           <dd>{p.role}</dd>
         </div>
-        <div>
-          <dt className="label mb-1">Company</dt>
-          <dd><Ph>{p.company}</Ph></dd>
-        </div>
+        {(p.company || p.type) && (
+          <div>
+            <dt className="label mb-1">{p.company ? 'Company' : 'Type'}</dt>
+            <dd><Ph>{p.company || p.type}</Ph></dd>
+          </div>
+        )}
       </dl>
       <ul className="mt-8 flex max-w-md flex-wrap gap-2" aria-label="Technologies">
         {p.tech.slice(0, 5).map((t) => (
@@ -121,7 +123,7 @@ function HorizontalShowcase() {
             three builds.
           </p>
           <p className="mt-8 max-w-sm text-paper/70">
-            Real workflows from enterprise projects — safety compliance, ordering, and concurrent document access.
+            Real workflows — safety compliance, inventory ordering, and concurrent document access.
           </p>
         </div>
         {projects.map((p) => (

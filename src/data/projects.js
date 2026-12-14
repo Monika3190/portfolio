@@ -47,27 +47,27 @@ export const projects = [
       'Contributed shared, responsive building blocks (Material UI + Tailwind CSS) reused across modules.',
       'Secured API calls with JWT-based authentication and protected routes.',
     ],
-    outcome: '[Add an outcome you can confirm — e.g. feedback from users or the team]',
+    outcome: '', // optional — add a confirmed outcome to show an Outcome section
   },
   {
     slug: 'inventory-ordering',
     index: '02',
     title: 'Inventory Ordering Management',
     shortTitle: 'Inventory',
-    kicker: 'Inventory & ordering workflows',
-    company: '[Company / client name]',
-    year: '[Year]',
+    kicker: 'Inventory & ordering · Proof of concept',
+    company: '', // intentionally not shown
+    type: 'Proof of concept (POC)',
+    year: '',
     role: 'Frontend Developer',
-    team: '[Team size / setup]',
+    team: '',
     mockup: 'inventory',
     accent: '#ff6a2b',
     summary:
-      'An application for managing inventory and ordering workflows — browsing stock, building orders and tracking them — built from a library of reusable components backed by REST APIs.',
+      'A proof of concept for managing inventory and ordering workflows — browsing stock, building orders and tracking them — built from a library of reusable components backed by REST APIs.',
     contribution: [
-      'Developed the frontend for inventory and ordering screens in React.js.',
+      'Developed the frontend for the proof of concept’s inventory and ordering screens in React.js.',
       'Built reusable components — tables, filters, forms and status badges — shared across screens.',
       'Integrated REST APIs for inventory data and order workflows.',
-      '[Add any additional responsibility you owned]',
     ],
     tech: ['React.js', 'JavaScript (ES6+)', 'REST APIs', 'Reusable components'],
     challenges: [
@@ -88,9 +88,8 @@ export const projects = [
       'Extracted shared UI into reusable, configurable components so new screens were composed rather than rebuilt.',
       'Centralised API calls so data fetching, loading and error handling behaved the same on every screen.',
       'Kept layouts responsive so the workflows worked across screen sizes.',
-      '[Add the state-management approach you used, if any]',
     ],
-    outcome: '[Add an outcome you can confirm]',
+    outcome: '',
   },
   {
     slug: 'document-locking',
@@ -98,10 +97,10 @@ export const projects = [
     title: 'Document Locking & Access',
     shortTitle: 'Doc Locking',
     kicker: 'Concurrency handled in the UI',
-    company: '[Company / client name]',
-    year: '[Year]',
+    company: '', // intentionally not shown
+    year: '',
     role: 'Frontend Developer',
-    team: '[Team size / setup]',
+    team: '',
     mockup: 'lock',
     accent: '#9b8cff',
     summary:
@@ -110,7 +109,6 @@ export const projects = [
       'Implemented the document-locking workflow using Redux and REST API integration.',
       'When the first user opens a document, an API call updates its lock status and stores the current user and document information.',
       'Built the UI so other users cannot edit a locked document at the same time, and can see who holds it.',
-      '[Confirm how the lock is released — on close, after a timeout, or manually]',
     ],
     tech: ['React.js', 'Redux', 'REST APIs'],
     challenges: [
@@ -133,7 +131,7 @@ export const projects = [
       'Derive edit permission with a selector: editable only if the lock holder is the current user.',
       'Render a read-only view with a “locked by” banner for everyone else.',
     ],
-    outcome: '[Add an outcome you can confirm]',
+    outcome: '',
   },
 ]
 
